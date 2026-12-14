@@ -290,7 +290,6 @@
 - [sql-server](#sql-server)
 - [sqlite](#sqlite)
 - [stable-diffusion](#stable-diffusion)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [storybook](#storybook)
 - [sublime-text](#sublime-text)
@@ -499,7 +498,7 @@
 - [SugarAI-HQ/CopilotOne](https://github.com/SugarAI-HQ/CopilotOne) - Add Siri like Native AI Agents in you App.
 - [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat) - Open-source agentic security automation platform.
 - [microsoft/autogen](https://github.com/microsoft/autogen) - A programming framework for agentic AI
-- [NangoHQ/nango](https://github.com/NangoHQ/nango) - Connect your agents to 1,600+ APIs.
+- [NangoHQ/nango](https://github.com/NangoHQ/nango) - Connect your agents to 1,800+ APIs.
 - [eli64s/readme-ai](https://github.com/eli64s/readme-ai) - README file generator, powered by AI.
 - [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) - Build AI Agents, Visually
 - [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) - Open-Source Product for Controlled Data Agents
@@ -524,7 +523,6 @@
 ## ai 
 
 - [benjitaylor/agentation](https://github.com/benjitaylor/agentation) - The visual feedback tool for agents.
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
 - [kind-ui/agent-ui](https://github.com/kind-ui/agent-ui) - Framework-agnostic, agent-operable AI interface components built on UI SDK.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines) - Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
 - [vercel-labs/ui](https://github.com/vercel-labs/ui) - A library of behaviors for agents to build and drive the next generation of user interfaces.
@@ -727,7 +725,6 @@
 
 ## ai-agent 
 
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
 - [govctl-org/govctl](https://github.com/govctl-org/govctl) - A governance harness for AI coding.
 - [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) - Harness engineering beginner tutorial, from 0 to 1
 - [nexu-io/html-video](https://github.com/nexu-io/html-video) - Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An
@@ -742,11 +739,13 @@
 
 ## ai-agents 
 
+- [nocompiler-dev/NoCompiler](https://github.com/nocompiler-dev/NoCompiler) - Not Only Compiler. A typed assembly framework for machine-code generation, optimization, and formal verification in Lean 4.
+- [AgentsORG/grove](https://github.com/AgentsORG/grove) - Source control for people and agents, with one graph underneath. Git-compatible. Built on Zero.
 - [openai/openai-codemod](https://github.com/openai/openai-codemod) - A Codex plugin for planning, executing, and independently verifying code migrations across languages, frameworks, and technology stacks.
 - [bmcreations/bale](https://github.com/bmcreations/bale) - Keeps agent worktrees from filling your disk
 - [pierre-borckmans/clove](https://github.com/pierre-borckmans/clove) - Copy-on-write git worktrees with dependencies already installed
 - [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) - MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
+- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - Frontier harness for durable agents: run Codex, Claude, Antigravity, and Pi in one binary (nc) with subscriptions, API keys, or MPP, or embed in Rust and WASM.
 - [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep
 - [kind-ui/agent-ui](https://github.com/kind-ui/agent-ui) - Framework-agnostic, agent-operable AI interface components built on UI SDK.
 - [keyframery/keyframery](https://github.com/keyframery/keyframery) - Free, open-source components for Vercel's UI SDK: quiet by default, lively when you want it, sheets on phones and Agent view. For React and Vue.
@@ -1068,7 +1067,7 @@
 - [standard-webhooks/standard-webhooks](https://github.com/standard-webhooks/standard-webhooks) - The Standard Webhooks specification
 - [learnhouse/learnhouse](https://github.com/learnhouse/learnhouse) - The Next-gen Open Source learning platform for everyone ✨
 - [fabianlindfors/restate](https://github.com/fabianlindfors/restate) - Build reliable, understandable and debuggable backends with state machines
-- [NangoHQ/nango](https://github.com/NangoHQ/nango) - Connect your agents to 1,600+ APIs.
+- [NangoHQ/nango](https://github.com/NangoHQ/nango) - Connect your agents to 1,800+ APIs.
 - [poozlehq/poozle](https://github.com/poozlehq/poozle) - A single API for product integrations
 - [metatypedev/metatype](https://github.com/metatypedev/metatype) - Declarative API development platform. Build backend components with WASM, Typescript and Python, no matter where and how your (legacy) systems are.
 - [fern-api/fern](https://github.com/fern-api/fern) - Input OpenAPI. Output SDKs and Docs.
@@ -1738,7 +1737,6 @@
 
 ## chatgpt 
 
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
 - [MCPJam/inspector](https://github.com/MCPJam/inspector) - Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.
 - [alpic-ai/skybridge](https://github.com/alpic-ai/skybridge) - Skybridge is a full-stack TypeScript framework for MCP Apps and ChatGPT Apps. Type-safe. React-powered. Platform-agnostic.
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) - Your agent team, in one group chat.
@@ -1851,7 +1849,7 @@
 ## claude 
 
 - [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) - See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
+- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - Frontier harness for durable agents: run Codex, Claude, Antigravity, and Pi in one binary (nc) with subscriptions, API keys, or MPP, or embed in Rust and WASM.
 - [PsychQuant/che-ical-mcp](https://github.com/PsychQuant/che-ical-mcp) - macOS Calendar & Reminders MCP server (29 tools) — native Swift EventKit for Claude Desktop & Code. Events + reminders CRUD, recurring, batch ops, conflict & duplicate detection, per-event timezone, u
 - [tothalex/drift](https://github.com/tothalex/drift) - Review your working changes like a pull request — in the terminal. Block-scoped live diffs, GitHub/GitLab PR review, and send-to-AI-agent.
 - [crabbuild/compass](https://github.com/crabbuild/compass) - Native, local-first knowledge graph engine for code and project artifacts—inspired by Graphify, built in Rust, and evolving beyond it.
@@ -1893,7 +1891,6 @@
 - [bmcreations/bale](https://github.com/bmcreations/bale) - Keeps agent worktrees from filling your disk
 - [pierre-borckmans/clove](https://github.com/pierre-borckmans/clove) - Copy-on-write git worktrees with dependencies already installed
 - [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) - MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
 - [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep
 - [gotempsh/temps](https://github.com/gotempsh/temps) - AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCode — deployments, analytics, session rep
 - [krishhgg/Insomnia](https://github.com/krishhgg/Insomnia) - A macOS menu bar app that safely keeps your MacBook awake with the lid closed, for timed agent sessions.
@@ -2660,6 +2657,8 @@
 
 ## compiler 
 
+- [nocompiler-dev/NoCompiler](https://github.com/nocompiler-dev/NoCompiler) - Not Only Compiler. A typed assembly framework for machine-code generation, optimization, and formal verification in Lean 4.
+- [ParkerrDev/kern](https://github.com/ParkerrDev/kern) - An experimental systems language with checked arithmetic, executable contracts and a native x86-64 Linux compiler written in assembly.
 - [smithersai/vibelang](https://github.com/smithersai/vibelang) - Vibe lets you vibe your own language on TypeScript, so domain code reads like a spec, runs on Effect, and keeps the TypeScript ecosystem.
 - [pingdotgg/ts-rust](https://github.com/pingdotgg/ts-rust) - An experimental Rust port of the TypeScript 7 compiler (tsc)
 - [can1357/pon](https://github.com/can1357/pon) - Python 3.14, compiled to metal — JIT & AoT native compiler and runtime in Rust. Cranelift backend, ruff parser, Green Tea GC, byte-exact differential testing against CPython.
@@ -4180,7 +4179,7 @@
 - [devhubapp/devhub](https://github.com/devhubapp/devhub) - TweetDeck for GitHub - Filter Issues, Activities & Notifications - Web, Mobile & Desktop with 99% code sharing between them
 - [mcp-shark/mcp-shark](https://github.com/mcp-shark/mcp-shark) - Wireshark-like forensic analysis for Model Context Protocol communications  Capture, inspect, and investigate all HTTP requests and responses between your IDE and MCP servers
 - [Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) - A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS.
-- [transformerlab/transformerlab-app](https://github.com/transformerlab/transformerlab-app) - The open source research environment for AI researchers to seamlessly train, evaluate, and scale models from local hardware to GPU clusters.
+- [transformerlab/transformerlab-app](https://github.com/transformerlab/transformerlab-app) - [Archived, no longer maintained] The open source research environment for AI researchers to train, evaluate, and scale models from local hardware to GPU clusters.
 - [loglayer/loglayer](https://github.com/loglayer/loglayer) - A modern logging library for Javascript / Typescript that routes logs to various logging libraries, cloud providers, files, StatsD, and OpenTelemetry while providing a fluent API for specifying log me
 - [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) - Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.
 - [frappe/books](https://github.com/frappe/books) - Free Accounting Software
@@ -4661,6 +4660,7 @@
 
 ## git 
 
+- [AgentsORG/grove](https://github.com/AgentsORG/grove) - Source control for people and agents, with one graph underneath. Git-compatible. Built on Zero.
 - [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq) - Local PRs, stacked worktrees, and a merge queue in Git refs — for coding agents.
 - [autox-my/req](https://github.com/autox-my/req) - Git-native requirements engine: tells you when a requirement's meaning changed, and in which direction
 - [tothalex/drift](https://github.com/tothalex/drift) - Review your working changes like a pull request — in the terminal. Block-scoped live diffs, GitHub/GitLab PR review, and send-to-AI-agent.
@@ -8007,7 +8007,7 @@
 
 ## llm 
 
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
+- [nocompiler-dev/NoCompiler](https://github.com/nocompiler-dev/NoCompiler) - Not Only Compiler. A typed assembly framework for machine-code generation, optimization, and formal verification in Lean 4.
 - [kind-ui/agent-ui](https://github.com/kind-ui/agent-ui) - Framework-agnostic, agent-operable AI interface components built on UI SDK.
 - [ds-spec/detent-ui](https://github.com/ds-spec/detent-ui) - React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens. Installs with shadcn. Free and MIT, with Pro for more.
 - [jundot/omlx](https://github.com/jundot/omlx) - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
@@ -8642,7 +8642,6 @@
 
 - [viticci/MacRemote](https://github.com/viticci/MacRemote) - A permission-based MCP host app to give your Mac's local tools and MCPs to any cloud agent.
 - [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) - MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
 - [vercel-labs/ui](https://github.com/vercel-labs/ui) - A library of behaviors for agents to build and drive the next generation of user interfaces.
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [0sec-labs/0security](https://github.com/0sec-labs/0security) - Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations.
@@ -10058,7 +10057,6 @@
 ## openai 
 
 - [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) - See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
 - [openai/codex-security](https://github.com/openai/codex-security) - OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security
 - [yuriipalam/codex-status-bar](https://github.com/yuriipalam/codex-status-bar) - A compact macOS menu bar companion for Codex: live status icons, elapsed timers, active and unread sessions, usage indicators, and approval/input alerts.
 - [MCPJam/inspector](https://github.com/MCPJam/inspector) - Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.
@@ -10144,6 +10142,8 @@
 
 ## others 
 
+- [better-activity/better-activity](https://github.com/better-activity/better-activity) - Framework-agnostic, multi-database audit logging modeled on the architecture of better-auth. Declare your entities once, log everything that happens, query it with confidence.
+- [utopyin/effect-gpui](https://github.com/utopyin/effect-gpui) - A native GPUI Shell renderer for Effect UI and Effect Atom.
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [grovemotorco/manifold](https://github.com/grovemotorco/manifold) - 
 - [anomalyco/tear](https://github.com/anomalyco/tear) - Deterministic simulation and model-based testing. Verify your code.
@@ -10206,7 +10206,7 @@
 - [personalagentproxy/proxy](https://github.com/personalagentproxy/proxy) - Personal Agent Proxy is an open-source, self-hostable access layer that lets you connect your services once, give each AI agent granular permissions, and audit its activity; without copying the conten
 - [sqliteai/sqlite-multiwriter](https://github.com/sqliteai/sqlite-multiwriter) - Concurrent SQLite writes across threads and processes without modifying SQLite. No forks, no schema changes, up to 5.7x faster writes.
 - [microsoft/mxc](https://github.com/microsoft/mxc) - Policy-driven, layered isolation and containment
-- [jdx/jactionlint](https://github.com/jdx/jactionlint) - :octocat: Static checker for GitHub Actions workflow files
+- [jdx/jactionlint](https://github.com/jdx/jactionlint) - Lint, fix and run GitHub Actions workflows before you push.
 - [julia-script/effect-harness](https://github.com/julia-script/effect-harness) - 
 - [juspay/streamgres](https://github.com/juspay/streamgres) - A subscription-native sync engine for PostgreSQL.
 - [jdx/packslip](https://github.com/jdx/packslip) - A signed release manifest for vendor binaries
@@ -10310,7 +10310,7 @@
 - [Cocoanetics/SwiftBash](https://github.com/Cocoanetics/SwiftBash) - Pure-Swift sandboxed bash interpreter — embeddable in Mac/iOS apps. No Process/fork/exec; commands are Swift types; sandbox-by-default for FS, network, processes, and identity.
 - [workos/oagen](https://github.com/workos/oagen) - A framework for building custom SDK generators from OpenAPI
 - [vercel-labs/emulate](https://github.com/vercel-labs/emulate) - API emulators for local dev, CI and sandboxes
-- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - The Programming Language for Agents
+- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - A development system for agents to write programs directly as hex machine code
 - [gamesir-labs/gamehub-for-mac](https://github.com/gamesir-labs/gamehub-for-mac) - Issue tracking for the GameHub for Mac beta client （https://gamemac.com）
 - [rwx-research/abq](https://github.com/rwx-research/abq) - ABQ is a universal test runner that runs test suites in parallel. It’s the best tool for splitting test suites into parallel jobs locally or on CI
 - [b-nnett/codex-plusplus](https://github.com/b-nnett/codex-plusplus) - Codex++ tweak system for the Codex desktop app
@@ -11504,6 +11504,7 @@
 - [kevinSuttle/macOS-Defaults](https://github.com/kevinSuttle/macOS-Defaults) - A centralized place for the awesome work started by @mathiasbynens on .macos
 - [tillberg/gut](https://github.com/tillberg/gut) - Realtime bidirectional folder synchronization
 - [reviewdog/action-suggester](https://github.com/reviewdog/action-suggester) - :dog: Suggests any code changes based on diff through GitHub Multi-line code suggestions by using reviewdog
+- [hodgef/PRSS](https://github.com/hodgef/PRSS) - PRSS Site Creator. AI Powered Editor for Blogs & Websites using Github Pages. Available for Windows, MacOS and Linux.
 - [propjockey/css-media-vars](https://github.com/propjockey/css-media-vars) - A brand new way to write responsive CSS. Named breakpoints, DRY selectors, no scripts, no builds, vanilla CSS.
 - [Debdut/uuid-readable](https://github.com/Debdut/uuid-readable) - Generate Easy to Remember, Readable UUIDs, that are Shakespearean and Grammatically Correct Sentences 🥳
 - [netlify/netlify-identity-widget](https://github.com/netlify/netlify-identity-widget) - A zero config, framework free Netlify Identity widget
@@ -14004,6 +14005,7 @@
 
 ## programming-language 
 
+- [ParkerrDev/kern](https://github.com/ParkerrDev/kern) - An experimental systems language with checked arithmetic, executable contracts and a native x86-64 Linux compiler written in assembly.
 - [smithersai/vibelang](https://github.com/smithersai/vibelang) - Vibe lets you vibe your own language on TypeScript, so domain code reads like a spec, runs on Effect, and keeps the TypeScript ecosystem.
 - [darklang/dark](https://github.com/darklang/dark) - Darklang main repo, including language, backend, and infra
 - [ngs-lang/ngs](https://github.com/ngs-lang/ngs) - Next Generation Shell (NGS)
@@ -15338,6 +15340,7 @@
 
 ## rust 
 
+- [AgentsORG/grove](https://github.com/AgentsORG/grove) - Source control for people and agents, with one graph underneath. Git-compatible. Built on Zero.
 - [buddyh/dotdot](https://github.com/buddyh/dotdot) - Turn a 2nd-gen Amazon Echo Dot (postmarketOS/Nura) into a Wi-Fi voice satellite for ChatGPT Dot or any open voice AI stack — single Rust binary.
 - [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq) - Local PRs, stacked worktrees, and a merge queue in Git refs — for coding agents.
 - [datadog-labs/ephyra](https://github.com/datadog-labs/ephyra) - A property-based testing library for the LLM era
@@ -15346,7 +15349,7 @@
 - [dblock/already-tested](https://github.com/dblock/already-tested) - Skip duplicate CI with trusted, content-matched local-test claims. Native Rust binaries for Linux, macOS, and Windows.
 - [TerseAI/durable-actors](https://github.com/TerseAI/durable-actors) - Open Source Alternative to Durable Objects. Build multiplayer AI + complex agent coordination systems.
 - [morainedb/moraine](https://github.com/morainedb/moraine) - Run DuckLake entirely in object storage, no server required. A SlateDB-backed catalog, as a DuckDB extension and a Rust crate.
-- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - SDK for Frontier Embedded Agents.
+- [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode) - Frontier harness for durable agents: run Codex, Claude, Antigravity, and Pi in one binary (nc) with subscriptions, API keys, or MPP, or embed in Rust and WASM.
 - [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) - Fast and lightweight DB Client made in Rust and GPUI.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.
 - [autox-my/req](https://github.com/autox-my/req) - Git-native requirements engine: tells you when a requirement's meaning changed, and in which direction
@@ -16560,31 +16563,6 @@
 ## stable-diffusion 
 
 - [vercel/modelfusion](https://github.com/vercel/modelfusion) - The TypeScript library for building AI applications.
-
-## static-site-generator 
-
-- [brisa-build/brisa](https://github.com/brisa-build/brisa) - The Web Platform Framework.
-- [decaporg/decap-cms](https://github.com/decaporg/decap-cms) - A Git-based CMS for static site generators (formerly Netlify CMS)
-- [withastro/starlight](https://github.com/withastro/starlight) - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
-- [divriots/jampack](https://github.com/divriots/jampack) - Optimizes static websites for best user experience and best Core Web Vitals scores.
-- [hunvreus/pagescms](https://github.com/hunvreus/pagescms) - Give your team an editor for the content and media you already have in Git. No API, no migration, no integration. Every save is a commit.
-- [modernweb-dev/rocket](https://github.com/modernweb-dev/rocket) - The modern web setup for static sites with a sprinkle of JavaScript
-- [Doctave/doctave](https://github.com/Doctave/doctave) - A batteries-included developer documentation site generator
-- [withastro/astro](https://github.com/withastro/astro) - The web framework for content-driven websites.
-- [primocms/primo](https://github.com/primocms/primo) - Build client-editable sites with Claude, Codex, Cursor, or whatever comes next.
-- [shuding/nextra](https://github.com/shuding/nextra) - Simple, powerful and flexible site generation framework with everything you love from Next.js.
-- [hexojs/hexo](https://github.com/hexojs/hexo) - A fast, simple & powerful blog framework, powered by Node.js.
-- [junglejs/junglejs](https://github.com/junglejs/junglejs) - The Jamstack static site framework for Svelte
-- [Elderjs/elderjs](https://github.com/Elderjs/elderjs) - Elder.js is an opinionated static site generator and web framework for Svelte built with SEO in mind.
-- [hodgef/PRSS](https://github.com/hodgef/PRSS) - PRSS Site Creator. AI Powered Editor for Blogs & Websites using Github Pages. Available for Windows, MacOS and Linux.
-- [11ty/buildawesome](https://github.com/11ty/buildawesome) - A simpler site generator. Transforms a directory of templates (of varying types) into HTML.
-- [slatedocs/slate](https://github.com/slatedocs/slate) - Beautiful static documentation for your API
-- [chrisdiana/cms.js](https://github.com/chrisdiana/cms.js) - Client-Side JavaScript Site Generator
-- [eduardoboucas/staticman](https://github.com/eduardoboucas/staticman) - 💪  User-generated content for Git-powered websites
-- [react-static/react-static](https://github.com/react-static/react-static) - ⚛️ 🚀 A progressive static site generator for React.
-- [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) - React-based framework with performance, scalability, and security built in.
-- [vercel/next.js](https://github.com/vercel/next.js) - The React Framework
-- [docpad/docpad](https://github.com/docpad/docpad) - Empower your website frontends with layouts, meta-data, pre-processors (markdown, jade, coffeescript, etc.), partials, skeletons, file watching, querying, and an amazing plugin system. DocPad will str
 
 ## statistics 
 
