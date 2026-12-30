@@ -1483,7 +1483,7 @@
 - [asdf-vm/asdf](https://github.com/asdf-vm/asdf) - Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
 - [netgusto/nodebook](https://github.com/netgusto/nodebook) - Nodebook - Multi-Lang Web REPL + CLI Code runner
 - [ksync/ksync](https://github.com/ksync/ksync) - Sync files between your local system and a kubernetes cluster.
-- [hayorov/helm-gcs](https://github.com/hayorov/helm-gcs) - Manage Helm repositories on Google Cloud Storage 🔐 **privately**
+- [hayorov/helm-gcs](https://github.com/hayorov/helm-gcs) - Manage Helm repositories on Google Cloud Storage 🔐 privately
 - [kubedb/cli](https://github.com/kubedb/cli) - `kubectl` plugin for KubeDB
 - [kubernetes-sigs/external-dns](https://github.com/kubernetes-sigs/external-dns) - Configure external DNS servers dynamically from Kubernetes resources
 - [ahmetb/kubectx](https://github.com/ahmetb/kubectx) - Faster way to switch between clusters and namespaces in kubectl
@@ -1799,7 +1799,6 @@
 - [GoogleContainerTools/jib](https://github.com/GoogleContainerTools/jib) - 🏗 Build container images for your Java applications.
 - [dtinit/data-transfer-project](https://github.com/dtinit/data-transfer-project) - The Data Transfer Project makes it easy for platforms to build interoperable user data portability features. We are establishing a common framework, including data models and protocols, to enable dire
 - [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) - The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
-- [microsoft/typespec](https://github.com/microsoft/typespec) - 
 - [apache/iceberg](https://github.com/apache/iceberg) - Apache Iceberg
 - [kestra-io/kestra](https://github.com/kestra-io/kestra) - Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-version
 - [google/j2cl](https://github.com/google/j2cl) - Java to Closure JavaScript transpiler
@@ -4158,6 +4157,7 @@
 - [gitx/gitx](https://github.com/gitx/gitx) - The best fork of the best lightweight, visual git client for macOS.
 - [syncthing/syncthing-macos](https://github.com/syncthing/syncthing-macos) - Official frugal and native macOS Syncthing application bundle
 - [moonlight-stream/moonlight-ios](https://github.com/moonlight-stream/moonlight-ios) - GameStream client for iOS/tvOS
+- [alexmyczko/fnt](https://github.com/alexmyczko/fnt) - apt for fonts, the missing font manager for macOS/linux
 - [pulsely/PulseModemA](https://github.com/pulsely/PulseModemA) - "PulseModem A" is an iOS APRS client, that reads and reports APRS location and messages.
 - [wwwjfy/GMailinator](https://github.com/wwwjfy/GMailinator) - Mail.app plugin that adds Gmail-style keyboard shortcuts.
 - [nompute/GMailinator](https://github.com/nompute/GMailinator) - Mail.app plugin that adds Gmail-style keyboard shortcuts.
@@ -4515,7 +4515,7 @@
 
 ## Python 
 
-- [Den1zzDev/bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial Blood fork & rewrite of ziggity — 0-subprocess Git reads via maria-rcks/bit and PR JSON via maria-rcks/bh
+- [Den1zzDev/bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial Blood fork & rewrite of ziggity
 - [appautomaton/docker-for-apple-container](https://github.com/appautomaton/docker-for-apple-container) - Run docker and docker compose on macOS, backed by Apple's native container CLI. No Docker Desktop.
 - [ParkerrDev/metal-lang](https://github.com/ParkerrDev/metal-lang) - Metal is a systems programming language for AI agents. One layer above assembly, with executable specifications, proofs and native code generation.
 - [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) - One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
@@ -5144,6 +5144,7 @@
 - [jdx/jdix](https://github.com/jdx/jdix) - An MIT-licensed reimplementation of Nix in Rust — evaluator, store, and builder. No daemon, no /nix, no Nix required.
 - [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) - A from-scratch JavaScript engine in Rust — std only, zero deps, three tiers incl. an ARM64 JIT, 100% test262 (53,400/53,400)
 - [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) - Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 
+- [utopyin/effect-gpui](https://github.com/utopyin/effect-gpui) - A native GPUI Shell renderer for Effect UI and Effect Atom.
 - [AgentsORG/grove](https://github.com/AgentsORG/grove) - Source control for people and agents, with one graph underneath. Git-compatible. Built on Zero.
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [0xff-ai/omnifs](https://github.com/0xff-ai/omnifs) - a projected filesystem that turns APIs, services, and data sources into local files and directories
@@ -5169,7 +5170,7 @@
 - [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) - Fast and lightweight DB Client made in Rust and GPUI.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.
 - [autox-my/req](https://github.com/autox-my/req) - Git-native requirements engine: tells you when a requirement's meaning changed, and in which direction
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
 - [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
@@ -5369,7 +5370,7 @@
 - [theopfr/somo](https://github.com/theopfr/somo) - A human-friendly alternative to netstat for socket and port monitoring on Linux and macOS.
 - [Askannz/munal-os](https://github.com/Askannz/munal-os) - An experimental operating system fully written in Rust, with a unikernel design, cooperative scheduling and a security model based on WASM sandboxing.
 - [Muvon/octocode](https://github.com/Muvon/octocode) - Structural code intelligence for AI agents — semantic search, knowledge graphs, and a built-in MCP server in one Rust binary. Give Claude, Cursor, and any MCP client a deep understanding of your codeb
-- [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 local-first microVM runtime
+- [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 local-first & cloud microVMs for AI agents
 - [uutils/diffutils](https://github.com/uutils/diffutils) - Drop-in replacement of diffutils in Rust
 - [uutils/procps](https://github.com/uutils/procps) - Rust reimplementation of the procps project
 - [uutils/util-linux](https://github.com/uutils/util-linux) - Rust reimplementation of the util-linux project
@@ -6076,7 +6077,6 @@
 - [superluserdo/fake-home](https://github.com/superluserdo/fake-home) - Banish your programs that don't respect XDG base directory
 - [vijithassar/lit](https://github.com/vijithassar/lit) - a little preprocessor for literate programming
 - [matt-bartel/gh-clone-org](https://github.com/matt-bartel/gh-clone-org) - A github-cli extension script to clone all repositories in an organization, optionally filtering by topic.
-- [alexmyczko/fnt](https://github.com/alexmyczko/fnt) - apt for fonts, the missing font manager for macOS/linux
 - [erikw/vim-keybindings-everywhere-the-ultimate-list](https://github.com/erikw/vim-keybindings-everywhere-the-ultimate-list) - The ultimate list of which programs support Vim-like keybindings natively, or how they can be added with extensions. A collaborative project.
 - [lynaghk/sandboxtron](https://github.com/lynaghk/sandboxtron) - 
 - [BrowserBox/BrowserBox](https://github.com/BrowserBox/BrowserBox) - Self-hosted remote browser isolation (RBI) that runs Chromium on your servers and streams sessions to any web browser. Commercial; 14-day evaluation.
@@ -6561,7 +6561,6 @@
 - [Manzanita-Research/effect-cassowary](https://github.com/Manzanita-Research/effect-cassowary) - A linear constraint solver for Effect
 - [LesCommitters/effect-quantity](https://github.com/LesCommitters/effect-quantity) - Exact money, measurements and temperatures for Effect: decimal amounts, exact units, dimensions checked by the compiler
 - [better-activity/better-activity](https://github.com/better-activity/better-activity) - Framework-agnostic, multi-database audit logging modeled on the architecture of better-auth. Declare your entities once, log everything that happens, query it with confidence.
-- [utopyin/effect-gpui](https://github.com/utopyin/effect-gpui) - A native GPUI Shell renderer for Effect UI and Effect Atom.
 - [grovemotorco/manifold](https://github.com/grovemotorco/manifold) - 
 - [anomalyco/tear](https://github.com/anomalyco/tear) - Deterministic simulation and model-based testing. Verify your code.
 - [iduuck/systomic](https://github.com/iduuck/systomic) - Oxlint rules (JS plugin) that turn your design system into fixed rules.
@@ -7107,6 +7106,7 @@
 - [vega/ts-json-schema-generator](https://github.com/vega/ts-json-schema-generator) - Generate JSON schema from your Typescript sources
 - [opengovern/opensecurity](https://github.com/opengovern/opensecurity) - opensecurity: open-source security and compliance. See and secure your cloud, containers, code, networks, deployments, devices. Define your rules, get precise checks, fix gaps fast. Streamlined audits
 - [revertinc/revert](https://github.com/revertinc/revert) - Revert makes it incredibly easy to build integrations with any third party API
+- [microsoft/typespec](https://github.com/microsoft/typespec) - 
 - [stainless-api/stl-api](https://github.com/stainless-api/stl-api) - Stainless full-stack API Framework
 - [web3templates/nextly-template](https://github.com/web3templates/nextly-template) - Nextly Landing Page Template built with Next.js & TailwindCSS
 - [SubframeApp/subframe](https://github.com/SubframeApp/subframe) - Open-source developer tools by Subframe, including our CLI tool, Radix components, and doc site
